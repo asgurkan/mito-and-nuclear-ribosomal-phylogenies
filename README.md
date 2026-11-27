@@ -103,24 +103,3 @@ python scripts/fig_traces.py
 python scripts/fig_distances.py
 Rscript scripts/fig_trees.R
 ```
-
-The full analysis, from GenBank to trees, runs in this order from the repository root.
-Steps 04 and 06–08 need MAFFT, MACSE, Gblocks, IQ-TREE, MrBayes and BEAST 2; versions and
-settings are in [parameters.md](parameters.md). Their intermediate files go to `work/`, which is
-not tracked.
-
-| Step | Script | Output | Run time |
-|---|---|---|---|
-| Find species with all three markers | `01_find_candidates.py` | list for manual curation → `data/taxa.tsv` | minutes |
-| Download sequences | `02_download_sequences.py` | `data/sequences/` | minutes |
-| Cut 28S at the gene end | `03_trim_28S.py` | `work/28S_*.fasta` | seconds |
-| Align (MAFFT, MACSE, Gblocks) | `04_align.sh` | `data/alignments/` | minutes |
-| Concatenate, write partitions | `05_concatenate.R` | `data/alignments/` | seconds |
-| ML trees (IQ-TREE) | `06_iqtree.sh` | `results/trees/*_iqtree.contree` | ~1 h |
-| Bayesian trees (MrBayes) | `07_mrbayes.sh` | `results/trees/*_mrbayes.con.tre` | ~1 day |
-| Clock trees (BEAST 2) | `08_beast.sh` | `results/trees/*_beast_mcc.tree` | ~2 days |
-| Summarise the MCMC runs | `09_summarise_mcmc.py` | `results/mcmc/` | seconds |
-
-`01` and `02` need an email address for NCBI (`export NCBI_EMAIL=...`).
-The MCMC analyses are stochastic: a rerun gives the same trees and supports within
-MCMC error, not identical numbers.
