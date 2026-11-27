@@ -1,0 +1,221 @@
+IQ-TREE 2.0.7 built Nov 29 2024
+
+Partition file name: data/aln/rDNA.nex
+Input file name: data/aln/rDNA.aln.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 897784
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 25 taxa with 1 partitions and 5809 total sites (0% missing data)
+
+  ID  Name               Type	Seq	Site	Unique	Infor	Invar	Const
+   1  rRNA_18S+rRNA_28S  DNA	25	5809	1203	1011	4370	4370
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+R3:rRNA_18S+rRNA_28S
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+F+R3        -23669.742   47361.485 -        0   47361.530 -        0   47434.823 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+R3      1.0000  TIM3{0.722069,1.51955,3.41451}+F{0.23722,0.2607,0.301301,0.20078}+R3{0.790703,0.0894326,0.167983,2.62394,0.0413144,11.8242}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -23664.5119 (s.e. 381.5483)
+Unconstrained log-likelihood (without tree): -24609.8050
+Number of free parameters (#branches + #model parameters): 57
+Akaike information criterion (AIC) score: 47443.0239
+Corrected Akaike information criterion (AICc) score: 47444.1736
+Bayesian information criterion (BIC) score: 47823.0522
+
+Total tree length (sum of branch lengths): 1.0120
+Sum of internal branch lengths: 0.4144 (40.9470% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Abscondita_terminalis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--Abscondita_terminalis
+|
+|  +--Aquatica_lateralis
++--| (99)
+|  |                                              +--------------------Chauliognathus_opacus
+|  |                                           +--| (67)
+|  |                                           |  +---Sinopyrophorus_schimmeli
+|  |                                        +--| (70)
+|  |                                        |  +--Melanotus_villosus
+|  |           +----------------------------| (100)
+|  |           |                            +---Rhagophthalmus_giganteus
+|  |        +--| (91)
+|  |        |  |                    +--Diaphanes_citrinus
+|  |        |  |                 +--| (100)
+|  |        |  |                 |  |  +--Pyrocoelia_praetexta
+|  |        |  |                 |  +--| (100)
+|  |        |  |                 |     +--Pyrocoelia_thibetana
+|  |        |  |              +--| (60)
+|  |        |  |              |  +--Diaphanes_mendax
+|  |        |  |           +--| (64)
+|  |        |  |           |  +--Lampyris_noctiluca
+|  |        |  |        +--| (99)
+|  |        |  |        |  |  +--Diaphanes_nubilus
+|  |        |  |        |  +--| (100)
+|  |        |  |        |     +--Diaphanes_pectinealis
+|  |        |  |     +--| (98)
+|  |        |  |     |  |  +--Lucidina_sp_FM13
+|  |        |  |     |  +--| (100)
+|  |        |  |     |     |  +--Photinus_pyralis
+|  |        |  |     |     +--| (100)
+|  |        |  |     |        +--Photinus_signaticollis
+|  |        |  +-----| (100)
+|  |        |        +--Emeia_pseudosauteri
+|  |     +--| (100)
+|  |     |  |  +---------Drilaster_sp_FM16
+|  |     |  +--| (63)
+|  |     |     +---Stenocladius_sp_FM17
+|  |  +--| (99)
+|  |  |  +----Lamprigera_yunnana
+|  +--| (84)
+|     |  +--Curtos_bilineatus
+|     +--| (59)
+|        |  +--Pristolycus_sp_FM14
+|        +--| (100)
+|           +--Vesta_saturnalis
+|
+|  +--Pygoluciola_qingyu
++--| (84)
+   +--Pygoluciola_sp_FM18
+
+Tree in newick format:
+
+(Abscondita_terminalis:0.0078323547,(Aquatica_lateralis:0.0080348847,(((((((Chauliognathus_opacus:0.1689445767,Sinopyrophorus_schimmeli:0.0336490878)67:0.0083371082,Melanotus_villosus:0.0192200760)70:0.0114667106,Rhagophthalmus_giganteus:0.0374702173)100:0.2316045141,((((((Diaphanes_citrinus:0.0058065417,(Pyrocoelia_praetexta:0.0007404107,Pyrocoelia_thibetana:0.0007227602)100:0.0027928684)100:0.0059438125,Diaphanes_mendax:0.0049860076)60:0.0007859648,Lampyris_noctiluca:0.0238734107)64:0.0018285621,(Diaphanes_nubilus:0.0022669336,Diaphanes_pectinealis:0.0023612518)100:0.0077638197)99:0.0065006731,(Lucidina_sp_FM13:0.0200572107,(Photinus_pyralis:0.0082337806,Photinus_signaticollis:0.0121135527)100:0.0068485979)100:0.0052554184)98:0.0089364431,Emeia_pseudosauteri:0.0311549588)100:0.0524203269)91:0.0172649655,(Drilaster_sp_FM16:0.0830358188,Stenocladius_sp_FM17:0.0382425824)63:0.0093048550)100:0.0166037261,Lamprigera_yunnana:0.0460145685)99:0.0097027310,(Curtos_bilineatus:0.0223555676,(Pristolycus_sp_FM14:0.0049196351,Vesta_saturnalis:0.0083499326)100:0.0041196993)59:0.0012645991)84:0.0010821162)99:0.0027853163,(Pygoluciola_qingyu:0.0054091934,Pygoluciola_sp_FM18:0.0018328158)84:0.0017791198);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -23664.511365
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--Abscondita_terminalis
+|
+|  +--Aquatica_lateralis
++--| (99)
+|  |                                              +--------------------Chauliognathus_opacus
+|  |                                           +--| (67)
+|  |                                           |  +---Sinopyrophorus_schimmeli
+|  |                                        +--| (70)
+|  |                                        |  +--Melanotus_villosus
+|  |           +----------------------------| (100)
+|  |           |                            +---Rhagophthalmus_giganteus
+|  |        +--| (91)
+|  |        |  |                    +--Diaphanes_citrinus
+|  |        |  |                 +--| (100)
+|  |        |  |                 |  |  +--Pyrocoelia_praetexta
+|  |        |  |                 |  +--| (100)
+|  |        |  |                 |     +--Pyrocoelia_thibetana
+|  |        |  |              +--| (60)
+|  |        |  |              |  +--Diaphanes_mendax
+|  |        |  |           +--| (64)
+|  |        |  |           |  +--Lampyris_noctiluca
+|  |        |  |        +--| (99)
+|  |        |  |        |  |  +--Diaphanes_nubilus
+|  |        |  |        |  +--| (100)
+|  |        |  |        |     +--Diaphanes_pectinealis
+|  |        |  |     +--| (98)
+|  |        |  |     |  |  +--Lucidina_sp_FM13
+|  |        |  |     |  +--| (100)
+|  |        |  |     |     |  +--Photinus_pyralis
+|  |        |  |     |     +--| (100)
+|  |        |  |     |        +--Photinus_signaticollis
+|  |        |  +-----| (100)
+|  |        |        +--Emeia_pseudosauteri
+|  |     +--| (100)
+|  |     |  |  +---------Drilaster_sp_FM16
+|  |     |  +--| (63)
+|  |     |     +---Stenocladius_sp_FM17
+|  |  +--| (99)
+|  |  |  +----Lamprigera_yunnana
+|  +--| (84)
+|     |  +--Curtos_bilineatus
+|     +--| (59)
+|        |  +--Pristolycus_sp_FM14
+|        +--| (100)
+|           +--Vesta_saturnalis
+|
+|  +--Pygoluciola_qingyu
++--| (84)
+   +--Pygoluciola_sp_FM18
+
+
+Consensus tree in newick format: 
+
+(Abscondita_terminalis:0.0078371300,(Aquatica_lateralis:0.0080397290,(((((((Chauliognathus_opacus:0.1691018727,Sinopyrophorus_schimmeli:0.0336772963)67:0.0083505452,Melanotus_villosus:0.0192342264)70:0.0114806751,Rhagophthalmus_giganteus:0.0375000021)100:0.2318536022,((((((Diaphanes_citrinus:0.0058131114,(Pyrocoelia_praetexta:0.0007415471,Pyrocoelia_thibetana:0.0007228385)100:0.0027953246)100:0.0059502113,Diaphanes_mendax:0.0049912823)60:0.0007843914,Lampyris_noctiluca:0.0239012301)64:0.0018317592,(Diaphanes_nubilus:0.0022690346,Diaphanes_pectinealis:0.0023638815)100:0.0077721610)99:0.0065061822,(Lucidina_sp_FM13:0.0200787469,(Photinus_pyralis:0.0082413675,Photinus_signaticollis:0.0121263112)100:0.0068553735)100:0.0052597229)98:0.0089420552,Emeia_pseudosauteri:0.0311895349)100:0.0524763367)91:0.0172724411,(Drilaster_sp_FM16:0.0831064731,Stenocladius_sp_FM17:0.0382767357)63:0.0093030773)100:0.0166179815,Lamprigera_yunnana:0.0460458963)99:0.0097097626,(Curtos_bilineatus:0.0223708278,(Pristolycus_sp_FM14:0.0049223758,Vesta_saturnalis:0.0083553750)100:0.0041220364)59:0.0012647003)84:0.0010826425)99:0.0027858928,(Pygoluciola_qingyu:0.0054120877,Pygoluciola_sp_FM18:0.0018332899)84:0.0017794211);
+
+TIME STAMP
+----------
+
+Date and time: Tue Nov  3 23:19:02 2026
+Total CPU time used: 200.775031 seconds (0h:3m:20s)
+Total wall-clock time used: 126.2693273 seconds (0h:2m:6s)
+

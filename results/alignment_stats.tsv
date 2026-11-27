@@ -1,0 +1,5 @@
+alignment	taxa	sites	constant	parsimony_informative	singleton	site_patterns	gc_percent
+18S	25	2216	1700	359	157	518	53.5
+28S	25	3593	2670	652	271	744	57.8
+rDNA	25	5809	4370	1011	428	1203	56.2
+mito	25	11259	3974	6031	1254	6412	24.2

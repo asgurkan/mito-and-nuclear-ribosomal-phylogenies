@@ -1,0 +1,19 @@
+# Python and R packages for the summary and figure scripts.
+# The phylogenetics programs (MAFFT, MACSE, Gblocks, IQ-TREE, MrBayes, BEAST 2)
+# and their versions are listed in docs/methods.md.
+name: lampyridae
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - biopython
+  - numpy
+  - pandas
+  - matplotlib
+  - r-base
+  - r-ape
+  - r-ggplot2
+  - r-phangorn
+  - r-phytools
+  - bioconductor-treeio

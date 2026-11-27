@@ -1,0 +1,7 @@
+# intermediate files and raw MCMC output (large, reproducible from the scripts)
+work/
+data/sequences/genbank/
+__pycache__/
+.DS_Store
+.Rhistory
+.vscode/

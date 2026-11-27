@@ -1,0 +1,6 @@
+#nexus
+begin sets;
+  charset rRNA_18S_rRNA_28S = 1-2216  2217-5809;
+  charpartition mymodels =
+    TIM3+F+R3: rRNA_18S_rRNA_28S;
+end;

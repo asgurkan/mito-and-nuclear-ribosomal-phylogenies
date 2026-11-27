@@ -1,0 +1,5 @@
+#nexus
+begin sets;
+  charset rRNA_18S = 1-2216;
+  charset rRNA_28S = 2217-5809;
+end;

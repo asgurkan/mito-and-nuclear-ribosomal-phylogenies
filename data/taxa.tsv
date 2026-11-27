@@ -1,0 +1,26 @@
+taxon	role	family	mito	ssu_18S	lsu_28S	same_specimen	note
+Lamprigera_yunnana	ingroup	Lampyridae	MK292091.1	MK292068.1	MK292068.1	likely (same study; code only on rDNA record)	rDNA operon record; 18S/28S taken from rRNA features
+Abscondita_terminalis	ingroup	Lampyridae	MK292092.1	MK292069.1	MK292069.1	likely (same study; code only on rDNA record)	
+Pygoluciola_qingyu	ingroup	Lampyridae	MK292093.1	MK292070.1	MK292070.1	likely (same study; code only on rDNA record)	mito labelled partial but has all 13 PCGs
+Pygoluciola_sp_FM18	ingroup	Lampyridae	MK292102.1	MK292078.1	MK292078.1	yes (FM code in both records)	mito partial, 13/13 PCGs
+Curtos_bilineatus	ingroup	Lampyridae	MK292114.1	MK292086.1	MK292086.1	likely (same study; code only on rDNA record)	
+Pristolycus_sp_FM14	ingroup	Lampyridae	MK292099.1	MK292075.1	MK292075.1	yes (FM code in both records)	mito partial, 13/13 PCGs
+Aquatica_lateralis	ingroup	Lampyridae	OM135506.1	OM182103.1	OM182106.1	unknown	check vouchers in GenBank records
+Diaphanes_nubilus	ingroup	Lampyridae	MK292094.1	MK292071.1	MK292071.1	likely (same study; code only on rDNA record)	
+Diaphanes_mendax	ingroup	Lampyridae	MK292116.1	MK292088.1	MK292088.1	likely (same study; code only on rDNA record)	
+Diaphanes_pectinealis	ingroup	Lampyridae	MK292118.1	MK292090.1	MK292090.1	likely (same study; code only on rDNA record)	
+Diaphanes_citrinus	ingroup	Lampyridae	MK292103.1	MK292079.1	MK292079.1	likely (same study; code only on rDNA record)	FM19 specimen; MH651351 is a complete mitogenome from another specimen
+Pyrocoelia_praetexta	ingroup	Lampyridae	MK292115.1	MK292087.1	MK292087.1	likely (same study; code only on rDNA record)	
+Pyrocoelia_thibetana	ingroup	Lampyridae	MK292117.1	MK292089.1	MK292089.1	likely (same study; code only on rDNA record)	
+Emeia_pseudosauteri	ingroup	Lampyridae	MK292112.1	MK292085.1	MK292085.1	likely (same study; code only on rDNA record)	
+Lucidina_sp_FM13	ingroup	Lampyridae	MK292098.1	MK292074.1	MK292074.1	yes (FM code in both records)	mito partial (13.6 kb), 13/13 PCGs, only 1 rRNA
+Vesta_saturnalis	ingroup	Lampyridae	MK292111.1	MK292083.1	MK292084.1	likely (same study; code only on rDNA record)	18S and 28S are in two separate records
+Drilaster_sp_FM16	ingroup	Lampyridae	MK292100.1	MK292076.1	MK292076.1	yes (FM code in both records)	mito partial, 13/13 PCGs
+Stenocladius_sp_FM17	ingroup	Lampyridae	MK292101.1	MK292077.1	MK292077.1	yes (FM code in both records)	mito partial, 13/13 PCGs
+Lampyris_noctiluca	ingroup	Lampyridae	KX087302.1	JN619150.1	KY317833.1	no	partial 18S (1.5 kb) and 28S (0.7 kb); no complete rDNA in its genome assembly
+Photinus_pyralis	ingroup	Lampyridae	KY778696.1	XR_004147638.1	XR_004147639.1	likely (line PpyrPB1 in both records)	rRNAs are RefSeq models from the genome assembly; KY317812/KY317841 are short alternatives
+Photinus_signaticollis	ingroup	Lampyridae	OP009437.1	OP009438.1	OP009438.1	likely (same study and locality)	same study; rDNA operon record
+Rhagophthalmus_giganteus	outgroup	Rhagophthalmidae	MK292104.1	MK292080.1	MK292080.1	likely (same study; code only on rDNA record)	close outgroup (lampyroid clade)
+Sinopyrophorus_schimmeli	outgroup	Sinopyrophoridae	MH065615.1	MK559544.1	MK559543.1	no	listed under Elateridae in NCBI taxonomy; 18S and 28S from two vouchers (KIZ:201902231/32)
+Melanotus_villosus	outgroup	Elateridae	KT876904.1	CAUJBP010000016.1:12060-14003:+	CAUJBP010000018.1:23700-27691:+	no	18S/28S complete copies from genome assembly GCA_963082815.1 (BioSample SAMEA9359409), replacing partial HQ333754.1/HQ333849.1; mito is another specimen (BMNH:1425245)
+Chauliognathus_opacus	outgroup	Cantharidae	FJ613418.1	HM156710.1	HM156702.1	no	rRNAs share voucher BT0055; suggested root

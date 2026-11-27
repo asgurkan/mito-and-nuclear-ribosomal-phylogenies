@@ -1,0 +1,13 @@
+program	marker	parameter	ess_run1	ess_run2	psrf
+MrBayes	mito	log_likelihood	589.3	427.9	0.9997
+MrBayes	mito	log_posterior	437.3	262.9	1.013
+MrBayes	mito	tree_length	14.04	7.054	1.066
+MrBayes	rdna	log_likelihood	166.4	210	0.9986
+MrBayes	rdna	log_posterior	172.3	210	1
+MrBayes	rdna	tree_length	205	196.4	1.003
+BEAST	mito	log_likelihood	571.5	605.6	1.004
+BEAST	mito	log_posterior	81.02	48.08	1.012
+BEAST	mito	tree_length	22.28	42.04	1.002
+BEAST	rdna	log_likelihood	2891	2571	1
+BEAST	rdna	log_posterior	1610	1730	1
+BEAST	rdna	tree_length	2914	2076	1.001
