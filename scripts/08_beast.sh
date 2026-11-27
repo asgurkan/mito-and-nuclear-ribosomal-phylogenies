@@ -2,7 +2,7 @@
 # Bayesian trees with a relaxed clock.  BEAST 2.7.7 (BEAST.base 2.7.8), ORC 1.2.1, BEASTLabs 2.0.3.
 #     packagemanager -add ORC          # also installs BEASTLabs
 #
-# analyses/beast/*_orc.xml were made in BEAUti (settings below and in project_report.pdf):
+# analyses/beast/*_orc.xml were made in BEAUti (settings in parameters.md):
 # same partitions and site models as MrBayes, optimised relaxed clock (mean rate 1),
 # Yule tree prior, Lampyridae constrained to be monophyletic, 30M steps, sampled every 3000.
 # Two independent runs per data set, combined after a 10 % burn-in each, then summarised as

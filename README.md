@@ -86,6 +86,7 @@ results/
   alignment_stats.tsv      site statistics of the alignments
   rf_distances.tsv         Robinson-Foulds distances between the trees
 figures/
+parameters.md              software versions and settings of every step
 project_report.pdf         project report: methods, results, interpretation
 ```
 
@@ -104,15 +105,9 @@ Rscript scripts/fig_trees.R
 ```
 
 The full analysis, from GenBank to trees, runs in this order from the repository root.
-Steps 04 and 06–08 need the programs below; their intermediate files go to `work/`, which is
-not tracked. The parameters of every step are in the scripts and in `analyses/`.
-
-| Step | Program | Version |
-|---|---|---|
-| Alignment | MAFFT, MACSE, Gblocks | 7.505, 2.x, 0.91b |
-| ML trees | IQ-TREE | 2.0.7 |
-| Bayesian trees | MrBayes | 3.2.7a |
-| Clock trees | BEAST 2 with ORC 1.2.1 and BEASTLabs 2.0.3 | 2.7.7 (BEAST.base 2.7.8) |
+Steps 04 and 06–08 need MAFFT, MACSE, Gblocks, IQ-TREE, MrBayes and BEAST 2; versions and
+settings are in [parameters.md](parameters.md). Their intermediate files go to `work/`, which is
+not tracked.
 
 | Step | Script | Output | Run time |
 |---|---|---|---|
